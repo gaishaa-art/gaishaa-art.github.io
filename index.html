@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Прикольный сайт</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color:white;
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:80px 20px;
+}
+
+h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:1.2rem;
+}
+
+.btn{
+    margin-top:25px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#2575fc;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    width:250px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    opacity:0.8;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🚀 Мой Прикольный Сайт</h1>
+    <p>Красивый, простой и современный.</p>
+    <button class="btn" onclick="showMessage()">Нажми меня</button>
+</header>
+
+<section class="cards">
+    <div class="card">
+        <h2>⚡ Быстро</h2>
+        <p>Работает без библиотек.</p>
+    </div>
+
+    <div class="card">
+        <h2>🎨 Красиво</h2>
+        <p>Градиенты и стеклянный стиль.</p>
+    </div>
+
+    <div class="card">
+        <h2>💡 Просто</h2>
+        <p>Легко редактировать под себя.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 • Сделано с ❤️
+</footer>
+
+<script>
+function showMessage() {
+    alert("Спасибо, что посетил сайт! 😎");
+}
+</script>
+
+</body>
+</html>
